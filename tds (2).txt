@@ -1,0 +1,10 @@
+Console.WriteLine("+Soma+");
+Console.WriteLine("Digite um Número: ");
+int num = int.Parse(Console.ReadLine());
+
+Console.WriteLine("Digite outro Número: ");
+int num2 = int.Parse(Console.ReadLine());
+
+int soma = num +  num2;
+
+Console.WriteLine("Resultado = " + soma);

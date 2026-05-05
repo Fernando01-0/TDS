@@ -1,0 +1,25 @@
+Console.WriteLine("Menu");
+Console.WriteLine("Selecione uma opção");
+Console.WriteLine("1 - Coxinha ");
+Console.WriteLine("2 - Hamburguer ");
+Console.WriteLine("3 - Pastel ");
+
+int opt = int.Parse(Console.ReadLine());
+
+switch (opt)
+{
+    case 1:
+
+        Console.WriteLine("Selecionou Coxinha");
+        break;
+
+    case 2:
+
+        Console.WriteLine("Selecionou Hamburguer");
+        break;
+
+    case 3:
+
+        Console.WriteLine("Selecionou Pastel");
+        break;
+}
